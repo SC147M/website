@@ -56,6 +56,13 @@ class IndexController extends AbstractController
     }
     
     /**
+     * @Route("/clubliga1", name="clubliga1")
+     */
+    public function clubLiga1() {
+        return $this->render('club_liga/clubliga1.html.twig');
+    }
+    
+    /**
      * @Route("/clubliga2", name="clubliga2")
      */
     public function clubLiga2() {

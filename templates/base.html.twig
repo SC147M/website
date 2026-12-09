@@ -92,9 +92,12 @@
                                         Adminbereich</a>
                                 {% endif %}
                                 {% if is_granted('ROLE_USER') %}
-                                    <a class="dropdown-item" href="{{ path('clubliga') }}"><i
+                                    <a class="dropdown-item" href="{{ path('clubliga1') }}"><i
                                                 class="fa fa-list-ol" aria-hidden="true"></i>
-                                        Club-Liga</a>
+                                        Club-Liga 1</a>
+                                    <a class="dropdown-item" href="{{ path('clubliga2') }}"><i
+                                                class="fa fa-list-ol" aria-hidden="true"></i>
+                                        Club-Liga 2</a>
                                     <a class="dropdown-item" href="{{ path('reservation_index') }}"><i
                                                 class="fa fa-calendar" aria-hidden="true"></i>
                                         Tischreservierung</a>
